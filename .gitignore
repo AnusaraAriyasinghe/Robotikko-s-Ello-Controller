@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Webots per-user window/session state
+worlds/.*.wbproj
+*.wbproj
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
